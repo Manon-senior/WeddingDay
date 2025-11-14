@@ -1,0 +1,27 @@
+body { 
+    font-family: 'Inter', sans-serif; 
+}
+
+.heading { 
+    font-family: 'Playfair Display', serif; 
+}
+
+.hero-bg {
+    background: linear-gradient(135deg, rgba(255, 182, 193, 0.8), rgba(255, 240, 245, 0.9)),
+                url('../images/wedding-hero.jpg') center/cover;
+}
+
+.service-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+.step-card {
+    background: linear-gradient(135deg, #fff5f5, #fef7ef);
+}
+
+/* Mobile menu styles would go here if needed */
